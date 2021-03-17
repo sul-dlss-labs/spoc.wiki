@@ -1,20 +1,3 @@
-Captured from our discussion in SLACK:
-
-One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
-
-
-Appears in 10 Checklist datasets:
- GBIF Backbone Taxonomy
- Catalogue of Life
- World Register of Marine Species
- Integrated Taxonomic Information System (ITIS)
- International Barcode of Life project (iBOL) Barcode Index Numbers (BINs)
- English Wikipedia - Species Pages
- World Register of Introduced Marine Species (WRiMS)
- Global Register of Introduced and Invasive Species - United States of America (Contiguous)
- Global Invasive Species Database
- Marine Invaders of the NE Pacific
-
 # What is our data output Phase 1?
 
 A spreadsheet list of observations formatted appropriately to load into GBIF via [VertNet](http://portal.vertnet.org/publishers) with Hopkins Marine Station as publisher. 
@@ -26,6 +9,21 @@ Amanda has been checking the GROBID results of student papers and [shares observ
 Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 had corrupted PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text. 
 75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
 387 - These need to be OCR'd - Amanda will run through FineReader
+
+# What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
+
+One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
+
+*  GBIF Backbone Taxonomy
+*  Catalogue of Life
+*  World Register of Marine Species
+*  Integrated Taxonomic Information System (ITIS)
+*  International Barcode of Life project (iBOL) Barcode Index Numbers (BINs)
+*  English Wikipedia - Species Pages
+*  World Register of Introduced Marine Species (WRiMS)
+*  Global Register of Introduced and Invasive Species - United States of America (Contiguous)
+*  Global Invasive Species Database
+*  Marine Invaders of the NE Pacific
 
 
 
