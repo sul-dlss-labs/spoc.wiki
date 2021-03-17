@@ -19,9 +19,9 @@ For each XML file (via GROBID) the divs are enumerated. Only divs that include a
 # What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
 
 habitat - source vocabulary is COPIOUS
-location - 
-taxon/species - 
-time - 
+location - Filtered - US Board on Geographic Names. Oregon/
+taxon/species - WoRMS - Pacific Ocean? Can't limit it. 
+time - ? Year or full date. 
 
 One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
 
