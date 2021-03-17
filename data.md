@@ -21,7 +21,13 @@ A spreadsheet list of observations formatted appropriately to load into GBIF via
 This suggests that each institution that uses the tool would output to a template spreadsheet and each would upload to GBIF under their own name.
 
 # Processing the Student Papers
-Amanda has been checking the GROBID results of student papers and [shares observations here](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
+Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
+
+Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 had corrupted PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text. 
+75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
+387 - These need to be OCR'd - Amanda will run through FineReader
+
+
 
 
 
