@@ -1,6 +1,7 @@
 # Stanford University Libraries
 ## Species Occurrence Phase One
 
-### NER and Relation Extraction Models
+### Topics
+[NER-and-Relation-Extraction-Models](/NER-and-Relation-Extraction-Models)
 
 
