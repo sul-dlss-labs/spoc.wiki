@@ -6,4 +6,6 @@
 
 [Data sources and knowledge graphs](data)
 
+[SPOC Verifier](SPOC-Verifier)
+
 
