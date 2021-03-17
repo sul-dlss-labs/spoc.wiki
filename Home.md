@@ -2,7 +2,7 @@
 ## Species Occurrence Phase One
 
 ### Topics
-[Models and Methods](Models and Methods)
+[Models and Methods](models-and-methods)
 
 [Data sources and knowledge graphs](data)
 
