@@ -8,4 +8,6 @@
 
 [SPOC Verifier](SPOC-Verifier)
 
+### Work Cycle March 22-26, 2019
+
 
