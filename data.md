@@ -10,10 +10,18 @@ Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 ha
 75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
 387 - These need to be OCR'd - Amanda will run through FineReader
 
+Note here what is stripped out of the XML.
+Tables are where a lot of the S.O. occurs. 
+
 For each XML file (via GROBID) the divs are enumerated. Only divs that include at least one species occurrence are kept. 
 
 
 # What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
+
+habitat - source vocabulary is COPIOUS
+location - 
+taxon/species - 
+time - 
 
 One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
 
