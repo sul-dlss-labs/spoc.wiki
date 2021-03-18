@@ -14,6 +14,10 @@ Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 ha
 ## Entities - Locations
 We expect to find both named places ("Pacific Grove, CA") and local names ("Bird Rock") to come up in the student papers. To create an entity set of named places, we used lists from the U.S. Board on Geographic Names [Domestic Names Information System](https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names/download-gnis-data). We downloaded the files for California, Oregon and Washington, and then filtered the data to reduce the size of the entity set. We kept data for coastal counties only, and removed feature classes that were not likely to be coastal places. 
 
+## Entities - Genus and species names
+We used the full taxonomy from the [World Register of Marine Species](http://www.marinespecies.org/). 
+`[WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2021). World Register of Marine Species. Available from [https://www.marinespecies.org](https://www.marinespecies.org/) at VLIZ. Accessed 2021-1-11. doi:10.14284/170`
+
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
 
