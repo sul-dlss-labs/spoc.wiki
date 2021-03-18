@@ -19,6 +19,11 @@ We used the full taxonomy from the [World Register of Marine Species](http://www
 
 **Citation**: [WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2021). _World Register of Marine Species_. Available from [https://www.marinespecies.org](https://www.marinespecies.org/) at VLIZ. Accessed 2021-1-11. doi:10.14284/170
 
+## Entities - Habitats
+The COPIOUS project provides us with a corpus of habitats derived from 668 documents in the Biodiversity Heritage Library. 
+**Citation**: Nguyen N, Gabud R, Ananiadou S (2019) COPIOUS: A gold standard corpus of named entities towards extracting species occurrence from biodiversity literature. Biodiversity Data Journal 7: e29626. [https://doi.org/10.3897/BDJ.7.e29626](https://doi.org/10.3897/BDJ.7.e29626)
+
+###notes
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
 
@@ -26,9 +31,6 @@ For each XML file (via GROBID) the divs are enumerated. Only divs that include a
 
 # What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
 
-habitat - source vocabulary is COPIOUS
-location - Filtered - US Board on Geographic Names. Oregon/
-taxon/species - WoRMS - Pacific Ocean? Can't limit it. 
 time - ? Year or full date. 
 
 One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
