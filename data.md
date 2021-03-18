@@ -24,7 +24,7 @@ The COPIOUS project provides us with a corpus of habitats derived from 668 docum
 
 **Citation**: Nguyen N, Gabud R, Ananiadou S (2019) COPIOUS: A gold standard corpus of named entities towards extracting species occurrence from biodiversity literature. Biodiversity Data Journal 7: e29626. [https://doi.org/10.3897/BDJ.7.e29626](https://doi.org/10.3897/BDJ.7.e29626)
 
-###notes
+### notes
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
 
