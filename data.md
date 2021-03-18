@@ -3,18 +3,21 @@
 A spreadsheet list of observations formatted appropriately to load into GBIF via [VertNet](http://portal.vertnet.org/publishers) with Hopkins Marine Station as publisher. 
 This suggests that each institution that uses the tool would output to a template spreadsheet and each would upload to GBIF under their own name.
 
-# Processing the Student Papers
+# Data Inputs 
+## Student Papers - Processing from PDF to text
 Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
 
-Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 had corrupted PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text. 
-75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
-387 - These need to be OCR'd - Amanda will run through FineReader
+Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 had "corrupted" PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text. 
+* 75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
+* 387 - These had not yet been OCR'd - Amanda processed them through FineReader and re-uploaded to the Drive folder.
+
+## Entities - Locations
+We expect to find both named places ("Pacific Grove, CA") and local names ("Bird Rock") to come up in the student papers. To create an entity set of named places, we used lists from the U.S. Board on Geographic Names [Domestic Names Information System](https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names/download-gnis-data). We downloaded the files for California, Oregon and Washington, and then filtered the data to reduce the size of the entity set. We kept data for coastal counties only, and removed feature classes that were not likely to be coastal places. 
 
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
 
 For each XML file (via GROBID) the divs are enumerated. Only divs that include at least one species occurrence are kept. 
-
 
 # What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
 
