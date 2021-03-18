@@ -21,6 +21,7 @@ We used the full taxonomy from the [World Register of Marine Species](http://www
 
 ## Entities - Habitats
 The COPIOUS project provides us with a corpus of habitats derived from 668 documents in the Biodiversity Heritage Library. 
+
 **Citation**: Nguyen N, Gabud R, Ananiadou S (2019) COPIOUS: A gold standard corpus of named entities towards extracting species occurrence from biodiversity literature. Biodiversity Data Journal 7: e29626. [https://doi.org/10.3897/BDJ.7.e29626](https://doi.org/10.3897/BDJ.7.e29626)
 
 ###notes
