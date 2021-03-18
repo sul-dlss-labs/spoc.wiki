@@ -5,7 +5,7 @@ This suggests that each institution that uses the tool would output to a templat
 
 # Data Inputs 
 ## Student Papers - Collection Description
-The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades.
+The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades. As we seek funding to support the digitization and preservation of collections from partner institutions, the SPOC project
 
 | Institution| Approx. papers | Date Range| 
 | --- |:---:| :---:|
@@ -18,7 +18,7 @@ The Stanford Species Occurrences project is part of a larger effort with librari
 | Hopkins Marine Station / Stanford University* | 723 papers | 1963 - 2011 |
 | Wrigley Marine Science Center / USC, UCLA | 300 papers | 1970s - 2000 |
 
-![Google Map of library partners in the Data Over Decades project.](https://www.google.com/maps/d/u/0/edit?mid=1GAiOpYgy7YF0PdFR8m-wl1mOtJOhWdUx&usp=sharing)
+[Google Map of library partners in the Data Over Decades project.](https://www.google.com/maps/d/u/0/edit?mid=1GAiOpYgy7YF0PdFR8m-wl1mOtJOhWdUx&usp=sharing)
 
 ## Student Papers - From Paper - Digital
 ## Student Papers - Processing from PDF to text
