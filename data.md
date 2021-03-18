@@ -16,7 +16,8 @@ We expect to find both named places ("Pacific Grove, CA") and local names ("Bird
 
 ## Entities - Genus and species names
 We used the full taxonomy from the [World Register of Marine Species](http://www.marinespecies.org/). 
-Citation: [WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2021). World Register of Marine Species. Available from [https://www.marinespecies.org](https://www.marinespecies.org/) at VLIZ. Accessed 2021-1-11. doi:10.14284/170
+
+**Citation**: [WoRMS Editorial Board](https://www.marinespecies.org/aphia.php?p=popup&name=citation) (2021). _World Register of Marine Species_. Available from [https://www.marinespecies.org](https://www.marinespecies.org/) at VLIZ. Accessed 2021-1-11. doi:10.14284/170
 
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
