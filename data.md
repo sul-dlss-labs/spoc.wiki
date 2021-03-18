@@ -5,7 +5,7 @@ This suggests that each institution that uses the tool would output to a templat
 
 # Data Inputs 
 ## Student Papers - Collection Description
-The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades. As we seek funding to support the digitization and preservation of collections from partner institutions, the SPOC project
+The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We each hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades. As we seek funding to support the digitization and preservation of collections from partner institutions, the SPOC project explores the potential of natural language processing, machine learning, and data visualization to amplify the work of librarians in identifying and verifying observations in student papers.
 
 | Institution| Approx. papers | Date Range| 
 | --- |:---:| :---:|
@@ -15,12 +15,14 @@ The Stanford Species Occurrences project is part of a larger effort with librari
 | Bodega Marine Laboratory / UC Davis*| 3,800 papers | 1928 - present |
 | Moss Landing Marine Labs / CSU (consortium)*| 630 theses | 1999 - present |
 | UC Berkeley (research conducted at Hopkins) | 239 papers | 1947 - 1952 |
-| Hopkins Marine Station / Stanford University* | 723 papers | 1963 - 2011 |
+| **Hopkins Marine Station / Stanford University* | 746 papers | 1963 - 2011** |
 | Wrigley Marine Science Center / USC, UCLA | 300 papers | 1970s - 2000 |
 
 [Google Map of library partners in the Data Over Decades project.](https://www.google.com/maps/d/u/0/edit?mid=1GAiOpYgy7YF0PdFR8m-wl1mOtJOhWdUx&usp=sharing)
 
-## Student Papers - From Paper - Digital
+## Student Papers - From Paper to Digital
+We partnered with the Stanford Libraries [Digital Production Group (DPG)](https://library.stanford.edu/research/digitization-services/labs/digital-production-group) to scan all of the Hopkins Marine Station student papers. The DPG is staffed by highly skilled professional imaging specialists and student assistants, and they have well-established workflows for capturing and processing digital content, and accessioning it into the Stanford Digital Repository (SDR). Their scanning process generated, for each page, a high-resolution JPEG 2000, a text-searchable PDF, and a TEI XML file. They also generated a PDF of each full paper. These are all stored in SDR for preservation purposes. We are in the process of acquiring permission from the student authors to make their work available openly, but for now, the papers are available at the [citation-only](https://searchworks.stanford.edu/catalog?q=%22Hopkins+Marine+Station+student+papers+collection.%22&search_field=subject_terms) level. 
+
 ## Student Papers - Processing from PDF to text
 Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
 
