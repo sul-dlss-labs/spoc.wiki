@@ -24,11 +24,14 @@ The Stanford Species Occurrences project is part of a larger effort with librari
 We partnered with the Stanford Libraries [Digital Production Group (DPG)](https://library.stanford.edu/research/digitization-services/labs/digital-production-group) to scan all of the Hopkins Marine Station student papers. The DPG is staffed by highly skilled professional imaging specialists and student assistants, and they have well-established workflows for capturing and processing digital content, and accessioning it into the Stanford Digital Repository (SDR). Their scanning process generated, for each page, a high-resolution JPEG 2000, a text-searchable PDF, and a TEI XML file. They also generated a PDF of each full paper. These are all stored in SDR for preservation purposes. We are in the process of acquiring permission from the student authors to make their work available openly, but for now, the papers are available at the [citation-only](https://searchworks.stanford.edu/catalog?q=%22Hopkins+Marine+Station+student+papers+collection.%22&search_field=subject_terms) level. 
 
 ## Student Papers - Processing from PDF to text
-Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
+Jeremy used [GROBID](https://grobid.readthedocs.io/en/latest/) to process the text-searchable PDFs into TEI XML text files. "GROBID is a machine learning library for extracting, parsing and re-structuring raw documents such as PDF into structured XML/TEI encoded documents with a particular focus on technical and scientific publications." ([source](https://grobid.readthedocs.io/en/latest/Introduction/).
 
-Jeremy reports that out of the 462 PDFs that were not converted by GROBID, 75 had "corrupted" PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text. 
-* 75 - All but one of the corrupted files are from FHL. They are not PDF but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
+Jeremy reported that out of the 462 PDFs that were not converted by GROBID, 75 had "corrupted" PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text (not OCR'd). 
+* 75 - All but one of the corrupted files are from Friday Harbor Labs (FHL). They are not PDFs, but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
 * 387 - These had not yet been OCR'd - Amanda processed them through FineReader and re-uploaded to the Drive folder.
+All PDFs have now been processed with GROBID.
+
+Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
 
 ## Entities - Locations
 We expect to find both named places ("Pacific Grove, CA") and local names ("Bird Rock") to come up in the student papers. To create an entity set of named places, we used lists from the U.S. Board on Geographic Names [Domestic Names Information System](https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names/download-gnis-data). We downloaded the files for California, Oregon and Washington, and then filtered the data to reduce the size of the entity set. We kept data for coastal counties only, and removed feature classes that were not likely to be coastal places. 
