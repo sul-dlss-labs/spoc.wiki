@@ -4,6 +4,23 @@ A spreadsheet list of observations formatted appropriately to load into GBIF via
 This suggests that each institution that uses the tool would output to a template spreadsheet and each would upload to GBIF under their own name.
 
 # Data Inputs 
+## Student Papers - Collection Description
+The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades.
+
+| Institution| Approx. papers | Date Range| 
+| --- |:---:| :---:|
+| Bamfield Marine Sciences Centre (consortium)* | 5,300 papers | 1973 - present |
+| Friday Harbor Labs/ Univ. of Washington*	| 5,000 papers | 1946 - present |
+| Hatfield Marine Science Center / Oregon State Univ.*| 400 papers | 1967 - present |
+| Bodega Marine Laboratory / UC Davis*| 3,800 papers | 1928 - present |
+| Moss Landing Marine Labs / CSU (consortium)*| 630 theses | 1999 - present |
+| UC Berkeley (research conducted at Hopkins) | 239 papers | 1947 - 1952 |
+| Hopkins Marine Station / Stanford University* | 723 papers | 1963 - 2011 |
+| Wrigley Marine Science Center / USC, UCLA | 300 papers | 1970s - 2000 |
+
+![Google Map of library partners in the Data Over Decades project.](https://www.google.com/maps/d/u/0/edit?mid=1GAiOpYgy7YF0PdFR8m-wl1mOtJOhWdUx&usp=sharing)
+
+## Student Papers - From Paper - Digital
 ## Student Papers - Processing from PDF to text
 Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
 
