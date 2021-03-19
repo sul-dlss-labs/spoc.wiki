@@ -18,12 +18,12 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 
 ## Work Plan
 
-**Step 1 - First output  March 22-23**
+### Step 1 - First output  March 22-23
 
 * Output a list of genus/species, time, location
 * Contextual Text annotation viewer
 
-**Step 2 - First review  March 23**
+### Step 2 - First review  March 23
 
 Evaluate genus/species identification
 * How is WoRMS working? Having success? Do we need to modify?
@@ -31,16 +31,17 @@ Evaluate genus/species identification
 Evaluate time 
 * What kind of time indication do we get from the content, if any. How often are we relying on the metadata?
 
-**Step 3 - Location - display / lookup Map March 24-25**
+### Step 3 - Location - display / lookup Map March 24-25
 * https://deck.gl/
 * Yes/No annotation to the record
 
-**Step 4. Review/evaluation of mapping the data March 24-25**
+### Step 4. Review/evaluation of mapping the data March 24-25
 
-**Step 5. GBIF API Integration March 26**
+### Step 5. GBIF API Integration March 26
 Prepare output to GBIF and learn how GBIF data can help 
 
-Step 6. Documentation - Throughout the process
+### Step 6. Documentation - Throughout the process
+Move notes and outcomes to the Jupyter Book
 
 
 ## Topics
