@@ -1,24 +1,24 @@
-# Stanford University Libraries
-## Species Occurrence Phase One
+# Species Occurrence Phase One
 March 22-26, 2019
 
-**Objective:** [SPOC Verifier](https://docs.google.com/presentation/d/1zR8e6GBay7Hm6Wi05Dc9Y8Tg6MUBUnIe_xMudNfxvpI/edit#slide=id.gc1144deadb_0_146).  A prototype records verification application that allows  human oversight/verification for machine-identified species occurrences. The result will be a list of species occurrences extracted automatically from student papers. Readers will be able to approve or edit records. Approved records can be output (csv file) for upload to the Hopkins GBIF node. Visualizations to aid the evaluation (if time allows):  
+**Objective:** 
+[SPOC Verifier](https://docs.google.com/presentation/d/1zR8e6GBay7Hm6Wi05Dc9Y8Tg6MUBUnIe_xMudNfxvpI/edit#slide=id.gc1144deadb_0_146).  A prototype records verification application that allows  human oversight/verification for machine-identified species occurrences. The result will be a list of species occurrences extracted automatically from student papers. Readers will be able to approve or edit records. Approved records can be output (csv file) for upload to the Hopkins GBIF node. Visualizations to aid the evaluation (if time allows):  
 * contextual annotated text
 * mapped locations. 
 * Data lookup in WoRMS, GBIF, and/or Wikidata
 
-Daily Standup: 10:00-10:30am PDT (15-30 minutes)
+**Daily Standup:** 10:00-10:30am PDT (15-30 minutes)
 
-[Daily meeting notes](notes-1)
+[**Daily meeting notes**](notes-1)
 
-Communication channels/Quick links: 
+**Communication channels/Quick links:** 
 * #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
 * [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
 * Wiki (here): Daily standup notes and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
 * [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5):Student papers, locations, habitat, species: 
 
-### Work Plan
+## Work Plan
 
 **Step 1 - First output  March 22-23**
 
@@ -45,7 +45,7 @@ Prepare output to GBIF and learn how GBIF data can help
 Step 6. Documentation - Throughout the process
 
 
-### Topics
+## Topics
 [Models and Methods](models-and-methods)
 
 [Data sources and knowledge graphs](data)
