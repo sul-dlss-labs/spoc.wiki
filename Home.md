@@ -9,10 +9,19 @@
 [SPOC Verifier](SPOC-Verifier)
 
 ### Work Cycle March 22-26, 2019
-Daily Standup: 10:00-10:30am PDT
+Daily Standup: 10:00-10:30am PDT (15-30 minutes)
+
+[Daily meeting notes](notes-1)
+
+Communication: 
+* #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
+* Github Project: Write issues, annotate and track progress
+* Wiki (here): Daily standup notes and project timeline
+* [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
 
 [Phase 1 Work Plan](work-plan-1)
 
-[Daily meeting notes](notes-1)
+
+## Helpful Links
 
 
