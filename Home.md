@@ -11,11 +11,12 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 
 [Daily meeting notes](notes-1)
 
-Communication channels: 
+Communication channels/Quick links: 
 * #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
 * [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
 * Wiki (here): Daily standup notes and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
+* Student papers, locations, habitat, species: [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5)
 
 ### Work Plan
 
