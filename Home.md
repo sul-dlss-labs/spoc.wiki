@@ -2,7 +2,7 @@
 March 22-26, 2019
 
 **Objective:** 
-[SPOC Verifier](https://docs.google.com/presentation/d/1zR8e6GBay7Hm6Wi05Dc9Y8Tg6MUBUnIe_xMudNfxvpI/edit#slide=id.gc1144deadb_0_146).  A prototype records verification application that allows  human oversight/verification for machine-identified species occurrences. The result will be a list of species occurrences extracted automatically from student papers. Readers will be able to approve or edit records. Approved records can be output (csv file) for upload to the Hopkins GBIF node. Visualizations to aid the evaluation (if time allows):  
+[TAXA a species occurrence verifier](https://docs.google.com/presentation/d/1zR8e6GBay7Hm6Wi05Dc9Y8Tg6MUBUnIe_xMudNfxvpI/edit#slide=id.gc1144deadb_0_146).  A prototype records verification application that allows  human oversight/verification for machine-identified species occurrences. The result will be a list of species occurrences extracted automatically from student papers. Readers will be able to approve or edit records. Approved records can be output (csv file) for upload to the Hopkins GBIF node. Visualizations to aid the evaluation (if time allows):  
 * contextual annotated text
 * mapped locations. 
 * Data lookup in WoRMS, GBIF, and/or Wikidata
