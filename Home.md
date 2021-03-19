@@ -1,13 +1,6 @@
 # Stanford University Libraries
 ## Species Occurrence Phase One
 
-### Topics
-[Models and Methods](models-and-methods)
-
-[Data sources and knowledge graphs](data)
-
-[SPOC Verifier](SPOC-Verifier)
-
 ### Work Cycle March 22-26, 2019
 Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 
@@ -19,9 +12,15 @@ Communication:
 * Wiki (here): Daily standup notes and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
 
-[Phase 1 Work Plan](work-plan-1)
+### Phase 1 Work Plan
 
 
-## Helpful Links
+
+### Topics
+[Models and Methods](models-and-methods)
+
+[Data sources and knowledge graphs](data)
+
+[SPOC Verifier](SPOC-Verifier)
 
 
