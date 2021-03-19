@@ -16,7 +16,7 @@ Communication channels/Quick links:
 * [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
 * Wiki (here): Daily standup notes and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
-* Student papers, locations, habitat, species: [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5)
+* [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5):Student papers, locations, habitat, species: 
 
 ### Work Plan
 
