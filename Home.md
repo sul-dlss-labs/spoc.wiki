@@ -1,19 +1,6 @@
 # Stanford University Libraries
-## Species Occurrence Phase One Work Plan
-
+## Species Occurrence Phase One
 March 22-26, 2019
-
-Daily Standup: 10:00-10:30am PDT (15-30 minutes)
-
-[Daily meeting notes](notes-1)
-
-Communication: 
-* #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
-* [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
-* Wiki (here): Daily standup notes and project timeline
-* [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
-
-### Phase 1 Work Plan
 
 **Objective:** SPOC Verifier.  A prototype records verification application that allows  human oversight/verification for machine-identified species occurrences. The result will be a list of species occurrences extracted automatically from student papers. Readers will be able to approve or edit records. Approved records can be output (csv file) for upload to the Hopkins GBIF node.
 
@@ -21,6 +8,19 @@ Visualizations to aid the evaluation (if time allows):
 * contextual annotated text
 * mapped locations. 
 * Data lookup in WoRMS, GBIF, and/or Wikidata
+
+Daily Standup: 10:00-10:30am PDT (15-30 minutes)
+
+[Daily meeting notes](notes-1)
+
+Communication channels: 
+* #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
+* [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
+* Wiki (here): Daily standup notes and project timeline
+* [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
+
+### Work Plan
+
 
 ## Step 1 - First output  DAY 1-2
 
