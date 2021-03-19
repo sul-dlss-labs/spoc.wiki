@@ -15,7 +15,7 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 
 Communication: 
 * #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
-* Github Project: Write issues, annotate and track progress
+* [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
 * Wiki (here): Daily standup notes and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
 
