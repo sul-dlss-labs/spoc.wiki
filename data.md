@@ -79,7 +79,8 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
 *  English Wikipedia - Species Pages
 *  [World Register of Introduced Marine Species (WRiMS)](http://www.marinespecies.org/introduced/index.php)
    * No public API? Looks like only manual search and editing.
-*  Global Register of Introduced and Invasive Species - United States of America (Contiguous)
+*  [Global Register of Introduced and Invasive Species - United States of America (Contiguous)](http://www.griis.org/about.php)
+   * GRIIS checklists can be downloaded; they link out to the GBIF API.
 *  Global Invasive Species Database
 *  Marine Invaders of the NE Pacific
 
