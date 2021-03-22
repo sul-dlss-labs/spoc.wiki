@@ -61,9 +61,10 @@ time - ? Year or full date.
 One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
 
 *  [GBIF Backbone Taxonomy](https://www.gbif.org/)
-   * [Public API](https://www.gbif.org/developer/summary)
+   * [GBIF API](https://www.gbif.org/developer/summary)
    * Wikidata identifier: [GBIF Taxon ID](https://www.wikidata.org/wiki/Property:P846)
-*  Catalogue of Life
+*  [Catalogue of Life](https://www.catalogueoflife.org/)
+   * [COL API](https://www.catalogueoflife.org/about/colusage#col-api)
 *  World Register of Marine Species
 *  Integrated Taxonomic Information System (ITIS)
 *  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
