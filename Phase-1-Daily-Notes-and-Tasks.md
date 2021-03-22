@@ -14,7 +14,7 @@ Monday 22 March
 * Jeremy: Jeremy generated the initial dataframe last week (day-0). Some issues came up with the core data -- the papers. Paired with Josh this morning.
 * Josh: Worked through PRs. Whatever work ahead on the project board. 
 * Amanda: First spike!
-* Jessica: Getting up to speed on NER. Looked at how species are structured in wikidata. 
+* Jessica: Getting up to speed on NER. Looked at how species are structured in wikidata. Looking for public API? 
 * Nicole: taxa.stanford.edu has been created. Responded to questions on [mock-ups](https://docs.google.com/presentation/d/1zR8e6GBay7Hm6Wi05Dc9Y8Tg6MUBUnIe_xMudNfxvpI/edit#slide=id.gc1144deadb_0_146) Open question: can we do relations between entities or do we assume proximity and train a relation model as part of the process?
 
 ## Post-stand up Topics
