@@ -19,6 +19,10 @@ Monday 22 March
 
 ## Post-stand up Topics
 
+Review mock-ups
+Models? What are we using.
+Model card what about data sheet.
+
 
 ***
 ## Notes
