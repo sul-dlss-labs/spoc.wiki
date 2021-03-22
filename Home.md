@@ -25,8 +25,8 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 * Refined mock-ups and final output of verifier. 
 
 ### Step 2 - First review  March 23
-Initial Model card. Maybe Data sheet?
-Evaluate genus/species identification
+* Initial Model card. Maybe Data sheet?
+* Evaluate genus/species identification
 * How is WoRMS working? Having success? Do we need to modify?
 
 Evaluate time 
