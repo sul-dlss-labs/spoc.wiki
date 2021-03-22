@@ -83,7 +83,8 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * GRIIS checklists can be downloaded; they link out to the GBIF API.
 *  [Global Invasive Species Database](http://www.iucngisd.org/gisd/)
    * GISD is reliant on GRIIS database; web services are being developed.
-*  Marine Invaders of the NE Pacific
+*  [Marine Invaders of the NE Pacific](http://marineinvaders.myspecies.info/)
+   * No public API; potential export of data via Scratchpads?
 
 
 
