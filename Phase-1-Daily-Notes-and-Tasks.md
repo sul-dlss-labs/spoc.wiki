@@ -11,7 +11,7 @@ Also:
 Monday 22 March
 
 ## Notes
-* Jeremy:
+* Jeremy: Jeremy generated the initial dataframe last week (day-0)
 * Josh:
 * Amanda:
 * Jessica:
