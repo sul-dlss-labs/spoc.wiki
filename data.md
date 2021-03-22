@@ -61,6 +61,7 @@ time - ? Year or full date.
 One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
 
 *  GBIF Backbone Taxonomy
+   * Wikidata identifier: [GBIF Taxon ID](https://www.wikidata.org/wiki/Property:P846)
 *  Catalogue of Life
 *  World Register of Marine Species
 *  Integrated Taxonomic Information System (ITIS)
