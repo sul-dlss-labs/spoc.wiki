@@ -69,6 +69,7 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * [Web services API](http://www.marinespecies.org/aphia.php?p=webservice)
    * [WoRMS Taxon match tool](http://www.marinespecies.org/aphia.php?p=match)
    * [LifeWatch match tool](https://www.lifewatch.be/data-services/)
+   * Wikidata identifier: [WoRMS-ID for taxa](https://www.wikidata.org/wiki/Property:P850)
 *  Integrated Taxonomic Information System (ITIS)
 *  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
    * [Public Data API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
