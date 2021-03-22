@@ -81,7 +81,8 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * No public API? Looks like only manual search and editing.
 *  [Global Register of Introduced and Invasive Species - United States of America (Contiguous)](http://www.griis.org/about.php)
    * GRIIS checklists can be downloaded; they link out to the GBIF API.
-*  Global Invasive Species Database
+*  [Global Invasive Species Database](http://www.iucngisd.org/gisd/)
+   * GISD is reliant on GRIIS database; web services are being developed.
 *  Marine Invaders of the NE Pacific
 
 
