@@ -77,7 +77,8 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * [Public Data API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
    * Wikidata identifier: [BOLD Systems taxon ID](https://www.wikidata.org/wiki/Property:P3606)
 *  English Wikipedia - Species Pages
-*  World Register of Introduced Marine Species (WRiMS)
+*  [World Register of Introduced Marine Species (WRiMS)](http://www.marinespecies.org/introduced/index.php)
+   * No public API? Looks like only manual search and editing.
 *  Global Register of Introduced and Invasive Species - United States of America (Contiguous)
 *  Global Invasive Species Database
 *  Marine Invaders of the NE Pacific
