@@ -71,6 +71,8 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * [LifeWatch match tool](https://www.lifewatch.be/data-services/)
    * Wikidata identifier: [WoRMS-ID for taxa](https://www.wikidata.org/wiki/Property:P850)
 *  Integrated Taxonomic Information System (ITIS)
+   * [ITIS Web services](https://www.itis.gov/ws_description.html)
+   * Wikidata identifier:[ITIS TSN](https://www.wikidata.org/wiki/Property:P815)
 *  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
    * [Public Data API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
    * Wikidata identifier: [BOLD Systems taxon ID](https://www.wikidata.org/wiki/Property:P3606)
