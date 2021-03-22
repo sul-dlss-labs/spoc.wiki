@@ -11,7 +11,7 @@ Also:
 Monday 22 March
 
 ## Notes
-* Jeremy: Jeremy generated the initial dataframe last week (day-0). Some issues came up with the core data -- the papers. 
+* Jeremy: Jeremy generated the initial dataframe last week (day-0). Some issues came up with the core data -- the papers. Paired with Josh this morning.
 * Josh:
 * Amanda:
 * Jessica:
