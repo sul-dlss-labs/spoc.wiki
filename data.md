@@ -65,7 +65,10 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
    * Wikidata identifier: [GBIF Taxon ID](https://www.wikidata.org/wiki/Property:P846)
 *  [Catalogue of Life](https://www.catalogueoflife.org/)
    * [COL API](https://www.catalogueoflife.org/about/colusage#col-api)
-*  World Register of Marine Species
+*  [World Register of Marine Species](http://www.marinespecies.org/)
+   [Web services API](http://www.marinespecies.org/aphia.php?p=webservice)
+   [WoRMS Taxon match tool](http://www.marinespecies.org/aphia.php?p=match)
+   [LifeWatch match tool](https://www.lifewatch.be/data-services/)
 *  Integrated Taxonomic Information System (ITIS)
 *  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
    * [Public Data API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
