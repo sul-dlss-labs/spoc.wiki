@@ -22,6 +22,7 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 
 * Output a list of genus/species, time, location
 * Contextual Text annotation viewer
+* Refined mock-ups and final output of verifier. 
 
 ### Step 2 - First review  March 23
 
