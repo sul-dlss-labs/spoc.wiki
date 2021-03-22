@@ -64,7 +64,9 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
 *  Catalogue of Life
 *  World Register of Marine Species
 *  Integrated Taxonomic Information System (ITIS)
-*  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs); [Public API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
+*  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
+* * [Public API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
+* * Wikidata identifier: [BOLD Systems taxon ID](https://www.wikidata.org/wiki/Property:P3606)
 *  English Wikipedia - Species Pages
 *  World Register of Introduced Marine Species (WRiMS)
 *  Global Register of Introduced and Invasive Species - United States of America (Contiguous)
