@@ -1,5 +1,7 @@
 ## 2021-03-xx Example standup notes 
 
+## [Google Doc for live notes](https://docs.google.com/document/d/1M8f4mzg-xUPtOhCXXUX6SzJUcQkIygaj-cQ2ZKx7eLA/edit?usp=sharing)
+
 What did I do yesterday? What am I hoping to accomplish today? What’s blocking me? 
 
 Also: 
