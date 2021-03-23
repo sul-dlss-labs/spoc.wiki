@@ -76,7 +76,7 @@ One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_
 *  [International Barcode of Life project (iBOL)](https://ibol.org/) Barcode Index Numbers (BINs)
    * [Public Data API](http://www.boldsystems.org/index.php/resources/api?type=webservices)
    * Wikidata identifier: [BOLD Systems taxon ID](https://www.wikidata.org/wiki/Property:P3606)
-*  English Wikipedia - Species Pages
+*  [English Wikipedia - Species Pages](https://www.gbif.org/dataset/cbb6498e-8927-405a-916b-576d00a6289b)(GBIF dataset: Species pages extracted from the $LANG Wikipedia article XML dump from $DATE)
    * [API:query](https://www.mediawiki.org/wiki/API:Query) (module allows you to fetch information about a wiki and the data stored in it, such as the wikitext of a particular page, the links and categories of a set of pages, or the token you need to change wiki content)
    * [API:Main page](https://www.mediawiki.org/wiki/API:Main_page)
 *  [World Register of Introduced Marine Species (WRiMS)](http://www.marinespecies.org/introduced/index.php)
