@@ -12,7 +12,7 @@ Also:
 
 ## Tuesday 23 March
 ## Notes
-* Jeremy:
+* Jeremy: Finished up Zero-day tickets! Working on displaying dataframe of species records. Using Streamlit component that uses a rich functionality table - post-standup discussion about this.
 * Josh:
 * Amanda:
 * Jessica:
