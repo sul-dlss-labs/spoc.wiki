@@ -21,7 +21,7 @@ Also:
 * Nicole: Kickoff email out. Building Streamlit wrapper pages.
 
 ## Post-stand up Topics
-
+- Streamlit component that uses a rich functionality table
 
 ***
 Monday 22 March
