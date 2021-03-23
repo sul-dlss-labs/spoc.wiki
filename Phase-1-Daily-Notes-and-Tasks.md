@@ -7,6 +7,20 @@ Also:
 * opportunities for pairing
 * Outages (italicize name for outage during today’s standup)
 
+
+***
+
+Tuesday 23 March
+## Notes
+* Jeremy:
+* Josh:
+* Amanda:
+* Jessica:
+* Nicole: Kickoff email out. Building Streamlit wrapper pages.
+
+## Post-stand up Topics
+
+
 ***
 Monday 22 March
 
@@ -22,7 +36,6 @@ Monday 22 March
 Review mock-ups
 Models? What are we using.
 Model card what about data sheet.
-
 
 ***
 ## Notes
