@@ -9,7 +9,7 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 * Data lookup in WoRMS, GBIF, and/or Wikidata
 
 **Communication channels/Quick links:** 
-* [Google Doc for live notes](https://docs.google.com/document/d/1M8f4mzg-xUPtOhCXXUX6SzJUcQkIygaj-cQ2ZKx7eLA/edit?usp=sharing)
+* [Google Doc for daily stand-up notes](https://docs.google.com/document/d/1M8f4mzg-xUPtOhCXXUX6SzJUcQkIygaj-cQ2ZKx7eLA/edit?usp=sharing)
 * #ai-marinetext (Slack): Zoom link, Github updates and quick exchanges
 * [Github Project](https://github.com/sul-dlss-labs/spoc/projects/1): Write issues, annotate and track progress
 * Wiki (here): Daily standup notes and project timeline
