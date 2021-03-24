@@ -59,7 +59,7 @@ For each XML file (via GROBID) the divs are enumerated. Only divs that include a
 time - ? Year or full date. 
 
 [Overview of data types](https://docs.google.com/spreadsheets/d/1FwuCOm0Sq0HaauaQazn2bcgb1_xV0bGb2IJ10yqw2jk/edit?usp=sharing)
-One of the S.O. from the Hopkins student papers was _Batillaria attramentaria_ 
+(based on example S.O. _Batillaria attramentaria_ from the Hopkins student papers)
 
 *  [GBIF Backbone Taxonomy](https://www.gbif.org/)
    * [GBIF API](https://www.gbif.org/developer/summary)
