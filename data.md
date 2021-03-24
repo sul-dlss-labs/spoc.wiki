@@ -48,6 +48,9 @@ The COPIOUS project provides us with a corpus of habitats derived from 668 docum
 
 **Citation**: Nguyen N, Gabud R, Ananiadou S (2019) COPIOUS: A gold standard corpus of named entities towards extracting species occurrence from biodiversity literature. Biodiversity Data Journal 7: e29626. [https://doi.org/10.3897/BDJ.7.e29626](https://doi.org/10.3897/BDJ.7.e29626)
 
+## Entities - Time
+Year or full date? Use YYYY-MM-DD format.
+
 ### notes
 Note here what is stripped out of the XML.
 Tables are where a lot of the S.O. occurs. 
@@ -55,8 +58,6 @@ Tables are where a lot of the S.O. occurs.
 For each XML file (via GROBID) the divs are enumerated. Only divs that include at least one species occurrence are kept. 
 
 # What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
-
-time - ? Year or full date. 
 
 [Overview of data types](https://docs.google.com/spreadsheets/d/1FwuCOm0Sq0HaauaQazn2bcgb1_xV0bGb2IJ10yqw2jk/edit?usp=sharing)
 (based on example S.O. _Batillaria attramentaria_ from the Hopkins student papers)
