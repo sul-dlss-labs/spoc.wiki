@@ -10,9 +10,8 @@ They used an unsupervised model [PASMED](https://www.ncbi.nlm.nih.gov/pmc/articl
 # Knowledge Graphs
 [This paper uses knowledge graphs to supplement word embeddings for describing photographs](https://openaccess.thecvf.com/content_cvpr_2018/papers/Wang_Zero-Shot_Recognition_via_CVPR_2018_paper.pdf)
 
-"In this paper, we propose to distill both the implicit knowl-edge representations (i.e. word embedding) and explicitrelationships (i.e. knowledge graph) for learning visual clas-sifiers of novel classes. We build a knowledge graph whereeach node corresponds to a semantic category. These nodesare linked via relationship edges. The input to each node ofthe graph is the vector representation (semantic embedding)of each category."
+"In this paper, we propose to distill both the implicit knowledge representations (i.e. word embedding) and explicit relationships (i.e. knowledge graph) for learning visual classifiers of novel classes. We build a knowledge graph where each node corresponds to a semantic category. These nodes are linked via relationship edges. The input to each node of the graph is the vector representation (semantic embedding)of each category."
 
 
-![](/doc/TAXA_methods/TAXA_methods.001.png)
 
 
