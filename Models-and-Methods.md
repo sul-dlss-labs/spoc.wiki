@@ -7,5 +7,8 @@ They used two different approaches: Conditional Random Fields and Bi=directional
 Relations: Taxon-Geographical location, Taxon-Habitat, Taxon-Person and Taxon-Temporal expression
 They used an unsupervised model [PASMED](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4396593/) with has since been extended by a method that takes into account inter-sentence relationships [Learning Inter-Sentence, Disorder-Centric, Biomedical Relationships from Medical Literature.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7153107/)
 
+# Knowledge Graphs
+[This paper uses knowledge graphs to supplement word embeddings for describing photographs](https://openaccess.thecvf.com/content_cvpr_2018/papers/Wang_Zero-Shot_Recognition_via_CVPR_2018_paper.pdf)
+
 
 
