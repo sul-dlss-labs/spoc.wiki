@@ -16,6 +16,7 @@ Daily Standup: 10:00-10:30am PDT (15-30 minutes)
 * Wiki (here): work plan and project timeline
 * [Jupyter Book](https://sul-dlss-labs.github.io/spoc/intro.html): Documentation
 * [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5):Student papers, locations, habitat, species: 
+* [Phase 1 Retrospective](https://docs.google.com/document/d/1Ei6iJeoWBFLx5oqNP0vUl2LUTj8f8jjfSkWguOiZe34/edit?usp=sharing)
 
 ## Work Plan
 
