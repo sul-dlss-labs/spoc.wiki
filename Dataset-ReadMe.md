@@ -20,14 +20,14 @@ The data sources for this project include library collections, and entity sets f
 
 | Institution| Approx. papers | Date Range| 
 | --- |:---:| :---:|
-| Bamfield Marine Sciences Centre (consortium)* | 5,300 papers | 1973 - present |
+| Bamfield Marine Sciences Centre (consortium) | 5,300 papers | 1973 - present |
 | Friday Harbor Labs/ Univ. of Washington*	| 5,000 papers | 1946 - present |
 | Hatfield Marine Science Center / Oregon State Univ.*| 400 papers | 1967 - present |
 | Bodega Marine Laboratory / UC Davis*| 3,800 papers | 1928 - present |
-| Moss Landing Marine Labs / CSU (consortium)*| 630 theses | 1999 - present |
-| UC Berkeley (research conducted at Hopkins) | 239 papers | 1947 - 1952 |
-| **Hopkins Marine Station / Stanford University* | 746 papers | 1963 - 2011** |
-| Wrigley Marine Science Center / USC, UCLA | 300 papers | 1970s - 2000 |
+| Moss Landing Marine Labs / CSU (consortium)| 630 theses | 1999 - present |
+| UC Berkeley (research conducted at Hopkins)* | 239 papers | 1947 - 1952 |
+| Hopkins Marine Station / Stanford University* | 746 papers | 1963 - 2011** |
+| Wrigley Marine Science Center / USC, UCLA* | 300 papers | 1970s - 2000 |
 
 _Table 1. A list of project partners in the Data Over Decades project, with an approximate number of papers at each site. Partners who provided papers for the Species Occurrence project sprint are denoted by an (*)._
 
@@ -71,33 +71,22 @@ GROBID can identify numbers formatted as dates in the text. If a date was found,
 
 Prior to this work, the only papers that had been openly available online were the papers from the [Friday Harbor Laboratories](https://digital.lib.washington.edu/researchworks/handle/1773/16338). Some of the papers were discoverable via online library catalogs at their respective institution, and some were not available at all. We are not aware of similar efforts to text-mine species occurrences from student research papers using AI (but maybe link to work on text mining theses?). There is a [project](https://doi.org/10.15468/cocfqh) with Aninta S G, Sudarma P (2019). Biodiverskripsi: Biodiversity Theses Database. Version 1.4. Tambora Muda Indonesia. Sampling event dataset https://doi.org/10.15468/cocfqh accessed via GBIF.org on 2021-03-24} with the same idea - using undergraduate student papers as sources of biodiversity data - but the work of extracting the observations was done by hand.
 
-\subsection{\textbf{Who funded the creation of the dataset?}}
+## Who funded the creation of the dataset?
 
-Digitization of the Hopkins Marine Station student papers was supported through a combination of internal project-based funding and unrestricted Miller Library gift funds. Development work was supported internally by allocating staff hours from the Digital Library Systems and Services and Access Services units in Stanford University Libraries.
+Digitization of the [Hopkins Marine Station student papers](https://library.stanford.edu/hopkins/research-help/hopkins-marine-station-student-papers) was supported through a combination of internal project-based funding and unrestricted Miller Library gift funds. Development work was supported internally by allocating staff hours from the Digital Library Systems and Services and Access Services units in Stanford University Libraries.
 
-\subsection{\textbf{Knowledge bases}}
-In order to leverage existing (established? authoritative?) biodiversity data sources an initial review of data types and structures in several knowledge bases (databases for species occurrence, ontologies, taxonomies, and controlled vocabularies) was completed. A species occurrence, \textit{Batallaria attramentaria}, in the Hopkins Marine Station student papers was used as an example for comparing data (both taxonomic checklists and occurrences) about one species from various data sources (see Table 2, or have as appendix?). Knowledge bases that provide access to their data via a public application programming interface (API) were prioritized to address the need to query, retrieve, and share data.
+## Knowledge bases
+In order to leverage existing (established? authoritative?) biodiversity data sources an initial review of data types and structures in several knowledge bases (databases for species occurrence, ontologies, taxonomies, and controlled vocabularies) was completed. A species occurrence, _Batallaria attramentaria_ in the Hopkins Marine Station student papers was used as an example for comparing data (both taxonomic checklists and occurrences) about one species from various data sources (see Table 2, or have as appendix?). Knowledge bases that provide access to their data via a public application programming interface (API) were prioritized to address the need to query, retrieve, and share data.
 
 The Global Biodiversity Information Facility (GBIF), an international network and data infrastructure, is a robust knowledge base that aggregates species data from multiple sources including the Catalogue of Life (COL), Integrated Taxonomic Information System (ITIS), World Register of Marine Species (WoRMS), World Register of Introduced Marine Species (WRiMS), and includes a list of shared global taxon identifiers for each species (sourced from Wikidata). In contrast to the structured and standardized data in the authoritative knowledge bases listed above, English Wikipedia species pages often employ different and more vernacular terminology in describing species and their habitats in the article text (which could be useful?). While each species page does display some structured data in an "infobox" (populated from Wikidata) representing the hierarchical taxonomic ranks the species belongs to, it is not yet determined to what extent the Wikipedia and Wikidata communities can be responsible for managing biodiversity-related data.
 
 Further analysis is underway to inform potential data use for:
-\begin{enumerate}
-  \item Training data
-  \item Verification
-  \item Enriching occurrence data/visualization
-  \item Linked data and the biodiversity "knowledge graph"
-\end{enumerate}
+* Training data
+* Verification
+* Enriching occurrence data/visualization
+* Linked data and the biodiversity "knowledge graph"
 
-
-
-
-### notes
-Note here what is stripped out of the XML.
-Tables are where a lot of the S.O. occurs. 
-
-For each XML file (via GROBID) the divs are enumerated. Only divs that include at least one species occurrence are kept. 
-
-# What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
+### What knowledge bases might we use for 1. Training data, 2. Verification, 3. Enriching occurrence data/visualization?
 
 [Overview of data types](https://docs.google.com/spreadsheets/d/1FwuCOm0Sq0HaauaQazn2bcgb1_xV0bGb2IJ10yqw2jk/edit?usp=sharing)
 (based on example S.O. _Batillaria attramentaria_ from the Hopkins student papers)
