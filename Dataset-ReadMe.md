@@ -11,22 +11,12 @@ There are four key steps to the effort:
 * Location(s) (named; “Hopkins Beach”, “Fisherman’s Cove”)
 * Habitat type(s) (e.g., “subtidal”)
 2. Link these entities to authorities and draw information into the app from those sources to provide context for validation.
-3.Visualize the data spatially and temporally as part of validation. Where are observations located? What year?
+3. Visualize the data spatially and temporally as part of validation. Where are observations located? What year?
 4. Serve the metadata to relevant aggregators, e.g., the Global Biodiversity Information Facility | GBIF.
 
+# Data Sources 
 
-
-
-Student papers, locations, habitat, species: [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5)
-
-# What is our data output Phase 1?
-
-A spreadsheet list of observations formatted appropriately to load into GBIF via [VertNet](http://portal.vertnet.org/publishers) with Hopkins Marine Station as publisher. 
-This suggests that each institution that uses the tool would output to a template spreadsheet and each would upload to GBIF under their own name.
-
-# Data Inputs 
-## Student Papers - Collection Description
-The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We each hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades. As we seek funding to support the digitization and preservation of collections from partner institutions, the SPOC project explores the potential of natural language processing, machine learning, and data visualization to amplify the work of librarians in identifying and verifying observations in student papers.
+The data sources for this project include library collections, and entity sets from the literature and the United States Geological Survey (USGS), and a marine species database from the World Register of Marine Species. We provide more information on these data sources in the sections below. The undergraduate student research papers used in this project were assembled from several marine field research stations, with the potential for thousands more papers once the collections have been fully digitized (see Table 1). These papers were created annually, over several decades, as the capstone project for students taking an applied research course at their respective research station. 
 
 | Institution| Approx. papers | Date Range| 
 | --- |:---:| :---:|
@@ -39,20 +29,27 @@ The Stanford Species Occurrences project is part of a larger effort with librari
 | **Hopkins Marine Station / Stanford University* | 746 papers | 1963 - 2011** |
 | Wrigley Marine Science Center / USC, UCLA | 300 papers | 1970s - 2000 |
 
+_Table 1. A list of project partners in the Data Over Decades project, with an approximate number of papers at each site. Partners who provided papers for the Species Occurrence project sprint are denoted by an (*)._
+
 [Google Map of library partners in the Data Over Decades project.](https://www.google.com/maps/d/u/0/edit?mid=1GAiOpYgy7YF0PdFR8m-wl1mOtJOhWdUx&usp=sharing)
+
+Student papers, locations, habitat, species: [SPOC Drive](https://drive.google.com/drive/u/0/folders/1IeQODHCthjsqEbTyGEK0VbRmmutGwVe5)
+
+# Data Inputs 
+## Student Papers - Collection Description
+The Stanford Species Occurrences project is part of a larger effort with librarian partners up and down the western coast of North America. We each hold large collections of student research reports that contain observations of environmental conditions, species, and populations recorded over a span of at least nine decades. As we seek funding to support the digitization and preservation of collections from partner institutions, the SPOC project explores the potential of computational methods to amplify the work of librarians in identifying and verifying species observations in student papers.
 
 ## Student Papers - From Paper to Digital
 We partnered with the Stanford Libraries [Digital Production Group (DPG)](https://library.stanford.edu/research/digitization-services/labs/digital-production-group) to scan all of the Hopkins Marine Station student papers. The DPG is staffed by highly skilled professional imaging specialists and student assistants, and they have well-established workflows for capturing and processing digital content, and accessioning it into the Stanford Digital Repository (SDR). Their scanning process generated, for each page, a high-resolution JPEG 2000, a text-searchable PDF, and a TEI XML file. They also generated a PDF of each full paper. These are all stored in SDR for preservation purposes. We are in the process of acquiring permission from the student authors to make their work available openly, but for now, the papers are available at the [citation-only](https://searchworks.stanford.edu/catalog?q=%22Hopkins+Marine+Station+student+papers+collection.%22&search_field=subject_terms) level. 
 
+The following DPG staff contributed to the digitization and accessioning of the Hopkins Marine Station student papers: 
+* Katharine Dimitruk
+* Alexander Nguyen
+* Laura Nguyen
+* Linda Lam (supervisor)
+
 ## Student Papers - Processing from PDF to text
-Jeremy used [GROBID](https://grobid.readthedocs.io/en/latest/) to process the text-searchable PDFs into TEI XML text files. "GROBID is a machine learning library for extracting, parsing and re-structuring raw documents such as PDF into structured XML/TEI encoded documents with a particular focus on technical and scientific publications." ([source](https://grobid.readthedocs.io/en/latest/Introduction/)).
-
-Jeremy reported that out of the 462 PDFs that were not converted by GROBID, 75 had "corrupted" PDFs while the other 387 look like (from doing a random check) to be PDFs with images for text (not OCR'd). 
-* 75 - All but one of the corrupted files are from Friday Harbor Labs (FHL). They are not PDFs, but an HTML file that indicates the file is not available for download - an artifact of the web scraping process when papers are restricted.
-* 387 - These had not yet been OCR'd - Amanda processed them through FineReader and re-uploaded to the Drive folder.
-All PDFs have now been processed with GROBID.
-
-Amanda has been checking the GROBID results of student papers and [shares observations here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
+We used [GROBID](https://grobid.readthedocs.io/en/latest/) to process the text-searchable PDFs into TEI XML text files. "GROBID is a machine learning library for extracting, parsing and re-structuring raw documents such as PDF into structured XML/TEI encoded documents with a particular focus on technical and scientific publications." ([source](https://grobid.readthedocs.io/en/latest/Introduction/)). We did not do any training within GROBID to refine or improve the results, and based on some exploration of the parsing results, the project would benefit from some further work in this area. You can see some of the GROBID conversion results from student papers [here.](https://docs.google.com/spreadsheets/d/1gZNwFBXR-sf_D4_oAI1eqzY8QLFKKUlkdaLHSXs8lGs/edit?usp=sharing)
 
 ## Entities - Locations
 We expect to find both named places ("Pacific Grove, CA") and local names ("Bird Rock") to come up in the student papers. To create an entity set of named places, we used lists from the U.S. Board on Geographic Names [Domestic Names Information System](https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names/download-gnis-data). We downloaded the files for California, Oregon and Washington, and then filtered the data to reduce the size of the entity set. We kept data for coastal counties only, and removed feature classes that were not likely to be coastal places. 
@@ -68,7 +65,31 @@ The COPIOUS project provides us with a corpus of habitats derived from 668 docum
 **Citation**: Nguyen N, Gabud R, Ananiadou S (2019) COPIOUS: A gold standard corpus of named entities towards extracting species occurrence from biodiversity literature. Biodiversity Data Journal 7: e29626. [https://doi.org/10.3897/BDJ.7.e29626](https://doi.org/10.3897/BDJ.7.e29626)
 
 ## Entities - Time
-Year or full date? Use YYYY-MM-DD format.
+GROBID can identify numbers formatted as dates in the text. If a date was found, it was recorded. If no specific date was mentioned in the text, the year of the course was used.  YYYY-MM-DD format.
+
+## Has the dataset been used already? If so, where are the results so others can compare (e.g., links to published papers)?
+
+Prior to this work, the only papers that had been openly available online were the papers from the [Friday Harbor Laboratories](https://digital.lib.washington.edu/researchworks/handle/1773/16338). Some of the papers were discoverable via online library catalogs at their respective institution, and some were not available at all. We are not aware of similar efforts to text-mine species occurrences from student research papers using AI (but maybe link to work on text mining theses?). There is a [project](https://doi.org/10.15468/cocfqh) with Aninta S G, Sudarma P (2019). Biodiverskripsi: Biodiversity Theses Database. Version 1.4. Tambora Muda Indonesia. Sampling event dataset https://doi.org/10.15468/cocfqh accessed via GBIF.org on 2021-03-24} with the same idea - using undergraduate student papers as sources of biodiversity data - but the work of extracting the observations was done by hand.
+
+\subsection{\textbf{Who funded the creation of the dataset?}}
+
+Digitization of the Hopkins Marine Station student papers was supported through a combination of internal project-based funding and unrestricted Miller Library gift funds. Development work was supported internally by allocating staff hours from the Digital Library Systems and Services and Access Services units in Stanford University Libraries.
+
+\subsection{\textbf{Knowledge bases}}
+In order to leverage existing (established? authoritative?) biodiversity data sources an initial review of data types and structures in several knowledge bases (databases for species occurrence, ontologies, taxonomies, and controlled vocabularies) was completed. A species occurrence, \textit{Batallaria attramentaria}, in the Hopkins Marine Station student papers was used as an example for comparing data (both taxonomic checklists and occurrences) about one species from various data sources (see Table 2, or have as appendix?). Knowledge bases that provide access to their data via a public application programming interface (API) were prioritized to address the need to query, retrieve, and share data.
+
+The Global Biodiversity Information Facility (GBIF), an international network and data infrastructure, is a robust knowledge base that aggregates species data from multiple sources including the Catalogue of Life (COL), Integrated Taxonomic Information System (ITIS), World Register of Marine Species (WoRMS), World Register of Introduced Marine Species (WRiMS), and includes a list of shared global taxon identifiers for each species (sourced from Wikidata). In contrast to the structured and standardized data in the authoritative knowledge bases listed above, English Wikipedia species pages often employ different and more vernacular terminology in describing species and their habitats in the article text (which could be useful?). While each species page does display some structured data in an "infobox" (populated from Wikidata) representing the hierarchical taxonomic ranks the species belongs to, it is not yet determined to what extent the Wikipedia and Wikidata communities can be responsible for managing biodiversity-related data.
+
+Further analysis is underway to inform potential data use for:
+\begin{enumerate}
+  \item Training data
+  \item Verification
+  \item Enriching occurrence data/visualization
+  \item Linked data and the biodiversity "knowledge graph"
+\end{enumerate}
+
+
+
 
 ### notes
 Note here what is stripped out of the XML.
