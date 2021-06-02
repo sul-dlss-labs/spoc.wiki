@@ -10,7 +10,7 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 - 3. Plot papers and species by institution location (see figure 1)
 
 Figure 1
-![](https://github.com/sul-dlss-labs/spoc/blob/main/doc/SUL_AI_SPOC.png)
+![](https://github.com/sul-dlss-labs/spoc/blob/main/doc/Source_locations_papers.png)
 
 
 ***
