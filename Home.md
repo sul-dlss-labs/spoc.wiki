@@ -4,7 +4,9 @@ June 2 - ? Until next scheduled spike
 **objective:**
 Prepare and analyze data sets, including a graph database, in preparation for training a model to identify species occurrences + habit in student papers.  
 1. Extract species names from papers using [GNRD](https://gnrd.globalnames.org/api)
-2. Run a series of stats on our source data. For example:
+2. Filter GBIF by resulting extract
+3. Map speicies occurrences in GBIF to RDF
+3. Run a series of stats on our source data. For example:
 - 1. Distribution (# of papers) per institution, by year (or even more specific date)
 - 2. Using #1, plot the species names against paper dates
 - 3. Plot papers and species by institution location (see figure 1)
