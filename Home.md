@@ -9,6 +9,8 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 - 2. Using #1, plot the species names against paper dates
 - 3. Plot papers and species by institution location 
 
+![](https://files.slack.com/files-pri/T7SAV7LAD-F0203R1AKDH/spoc_summary.png)
+
 
 ***
 
