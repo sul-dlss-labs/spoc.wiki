@@ -9,8 +9,8 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 4. Run a series of stats on our source data. For example:
 - 1. Distribution (# of papers) per institution, by year (or even more specific date)
 - 2. Using #1, plot the species names against paper dates
-- 4. Generate network graph of relationships between species, location, habitat
-- 3. Plot papers and species by institution location (see figure 1)
+- 3. Generate network graph of relationships between species, location, habitat
+- 4. Plot papers and species by institution location (see figure 1)
 Figure 1
 <img src="https://github.com/sul-dlss-labs/spoc/blob/main/doc/Source_locations_papers.png" width="200">
 
