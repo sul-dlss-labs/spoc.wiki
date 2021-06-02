@@ -6,6 +6,8 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 1. Extract species names from papers using [GNRD](https://gnrd.globalnames.org/api)
 2. Filter WoRMS or GBIF by resulting extract
 3. Map species occurrences in GBIF or WoRMS to RDF
+- How accurate is location? 
+- Can habitat be determined? Found in Wikipedia?
 4. Run a series of stats on our source data. For example:
 - 1. Distribution (# of papers) per institution, by year (or even more specific date)
 - 2. Using #1, plot the species names against paper dates
