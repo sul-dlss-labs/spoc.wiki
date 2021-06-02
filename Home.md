@@ -7,9 +7,9 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 2. Run a series of stats on our source data. For example:
 - 1. Distribution (# of papers) per institution, by year (or even more specific date)
 - 2. Using #1, plot the species names against paper dates
-- 3. Plot papers and species by institution location 
+- 3. Plot papers and species by institution location (see figure 1)
 
-![](https://files.slack.com/files-pri/T7SAV7LAD-F0203R1AKDH/spoc_summary.png)
+
 
 
 ***
