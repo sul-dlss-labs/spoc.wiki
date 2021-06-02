@@ -7,6 +7,7 @@ Prepare and analyze data sets, including a graph database, in preparation for tr
 2. Filter WoRMS or GBIF by resulting extract
 3. Map species occurrences in GBIF or WoRMS to RDF
 - How accurate is location? 
+- Can we associate lat lon with habitat?
 - Can habitat be determined? Found in Wikipedia?
 4. Run a series of stats on our source data. For example:
 - 1. Distribution (# of papers) per institution, by year (or even more specific date)
