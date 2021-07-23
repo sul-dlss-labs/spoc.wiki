@@ -7,7 +7,7 @@ To create the volume on the VM, first extract the papers tar file in the ubuntu 
 ## Renewing LetsEncrypt Certificate
 See [directions](https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx) at cerbot.eff.org.
 
-1.  Log into EC2 instance (see above)
+1.  Log into EC2 instance
 1.  Shutdown running docker images: `cd spoc && sudo docker-compose stop`
 1.  Test certbot renewal `sudo certbot renew --dry-run`
 1.  Run renewal command `sudo certbot renew`
