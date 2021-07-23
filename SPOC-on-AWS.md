@@ -14,4 +14,4 @@ See [directions](https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx) at cerb
 1.  Copy the latest *fullchain{n}.pem* to `/home/ubuntu/spoc/config` and rename to *fullchain.pem*
 1.  Copy the latest *privkey{n}.pem* to `/home/ubuntu/spoc/config` and rename to *privkey.pem*
 1.  Rebuild http image `sudo docker-compose build --no-cache http`
-1.  Bring docker environment `back-p sudo docker-compose up -d`
+1.  Bring docker environment back-up `sudo docker-compose up -d`
